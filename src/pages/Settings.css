@@ -1,0 +1,56 @@
+.settings-grid {
+    display: grid;
+    gap: 1.5rem;
+    max-width: 800px;
+}
+
+.settings-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.disabled-input {
+    opacity: 0.7;
+    cursor: not-allowed;
+    background-color: rgba(0, 0, 0, 0.4) !important;
+}
+
+.settings-select {
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+    background-color: rgba(0, 0, 0, 0.2);
+    color: var(--text-primary);
+    font-size: 1rem;
+    outline: none;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.settings-select:focus {
+    border-color: var(--color-blue);
+}
+
+.settings-select option {
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
+}
+
+.w-auto {
+    width: auto;
+}
+
+.self-start {
+    align-self: flex-start;
+}
+
+.success-msg {
+    background-color: rgba(22, 163, 74, 0.1);
+    color: #4ade80;
+    padding: 0.75rem;
+    border-radius: var(--radius-md);
+    margin-top: 1rem;
+    border: 1px solid rgba(22, 163, 74, 0.2);
+}

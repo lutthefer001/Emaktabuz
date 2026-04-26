@@ -1,0 +1,151 @@
+.page-header {
+    margin-bottom: 2rem;
+}
+
+.page-header h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.grading-card {
+    padding: 0;
+    overflow: hidden;
+}
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.grading-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.grading-table th,
+.grading-table td {
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.grading-table th {
+    background-color: rgba(0, 0, 0, 0.2);
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.grading-table tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+.text-center {
+    text-align: center;
+}
+
+.font-medium {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.grade-cell {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.grade-cell.editable {
+    cursor: pointer;
+    border-radius: var(--radius-md);
+    transition: background-color 0.2s;
+    padding: 0.25rem;
+}
+
+.grade-cell.editable:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.grade-edit-mode {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.grade-edit-mode input {
+    width: 50px;
+    padding: 0.25rem 0.5rem;
+    text-align: center;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--color-blue);
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
+    outline: none;
+}
+
+.grade-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.grade-actions button {
+    font-size: 0.75rem;
+    padding: 0 0.25rem;
+}
+
+.text-red {
+    color: var(--grade-red);
+}
+
+.mt-4 {
+    margin-top: 1rem;
+}
+
+.grading-info {
+    padding: 1rem 1.5rem;
+    font-size: 0.875rem;
+}
+
+.subject-tabs {
+    background-color: var(--bg-surface);
+    padding: 0.5rem;
+    border-radius: var(--radius-lg);
+}
+
+.tab-btn {
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-md);
+    color: var(--text-secondary);
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.tab-btn:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.tab-btn.active {
+    background-color: var(--color-blue);
+    color: var(--color-white);
+}
+
+.settings-input {
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+    background-color: rgba(0, 0, 0, 0.2);
+    color: var(--text-primary);
+    font-size: 0.875rem;
+    outline: none;
+    min-width: 200px;
+}
+
+.settings-input:focus {
+    border-color: var(--color-blue);
+}
+
+.py-4 {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
